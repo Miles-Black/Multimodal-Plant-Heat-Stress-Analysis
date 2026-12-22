@@ -1,5 +1,5 @@
 # Multimodal-Plant-Heat-Stress-Analysis
-# Multimodal Plant Heat Stress Analysis
+**A Wearable Multimodal Platform for Monitoring Plant Heat Stress via Leaf VOCs and Relative Humidity**
 
 ## Overview
 This repository contains the Python code and experimental data used for principal component analysis (PCA) and machine learning (ML) analysis of a multimodal wearable sensing platform for plant heat stress identification.
@@ -37,12 +37,35 @@ Six tomato plants were investigated, comprising three control and three heat-str
 5. Run all cells sequentially to reproduce the analysis and figures.
 
 ## Associated Publication
-This repository accompanies our manuscript on multimodal wearable sensing for plant heat stress monitoring.
 
-## Author
-Elvis Sangmen
-Department of Electrical Engineering
-The Pennsylvania State University, USA
+This repository accompanies the manuscript entitled:
+
+**A Wearable Multimodal Platform for Monitoring Plant Heat Stress via Leaf VOCs and Relative Humidity**
+
+## Authors
+
+- Elvis D. Sangmen
+- Vinay Kammarchedu
+- Lana Joharji
+- Matthew Randa
+- Sandra Senyo Fometu
+- Ruairidh J. H. Sawers
+- Aida Ebrahimi
+
+## Affiliations
+
+- The Pennsylvania State University, USA
+- King Fahd University of Petroleum and Minerals, Saudi Arabia
+
+## Corresponding Author
+
+Dr. Aida Ebrahimi  
+Department of Electrical Engineering  
+The Pennsylvania State University  
+Email: sue66@psu.edu
 
 ## Citation
-Please cite the associated publication when using this code or dataset.
+
+If you use this code or dataset in your research, please cite the associated publication.
+
+Manuscript currently under review. Publication details and DOI will be updated upon publication.
